@@ -1,7 +1,6 @@
 services:
     - type: web
       runtime: 'node'
-      repo: https://github.com/cinepro-org/core
       name: cinepro-core
       plan: free
       autoDeploy: false
